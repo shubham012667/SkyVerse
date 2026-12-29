@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071018">
+<title>SKYVERSE — Shubham Kumar</title>
+<meta name="description" content="Explore Shubham Kumar's software development and machine learning portfolio through a futuristic interactive interface.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="experience.css">
+</head>
+<body data-mode="hybrid">
+<div class="grain"></div>
+<div id="scrollTrace" aria-hidden="true"></div>
+<div class="boot-screen" id="bootScreen" hidden role="dialog" aria-modal="true" aria-label="SKYVERSE startup">
+  <div class="boot-shell"><div class="boot-emblem"><i></i><i></i><i></i><div>SK</div></div>
+  <p class="eyebrow boot-label">SHUBHAM KUMAR</p><h2>SKYVERSE</h2>
+  <div class="boot-readout"><span id="bootStatus">Initializing interface</span><span id="bootPercent">0%</span></div><div class="boot-track"><i id="bootProgress"></i></div>
+  <div class="boot-lines" aria-hidden="true"><span>CORE INTERFACE</span><span>PROJECT ARCHIVE</span><span>NOVA ASSISTANT</span></div>
+  <button class="outline-btn" id="skipBoot">Skip intro</button></div>
+</div>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="Shubham Kumar home"><span class="brandmark"><i></i><i></i><i></i></span><span>SKY<span class="brand-dot">VERSE</span></span></a>
+  <nav id="nav" aria-label="Main navigation">
+    <a class="active" href="#home">Overview</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="header-actions"><button id="mode" class="mode-button" title="Switch interface theme" aria-label="Switch interface theme"><span class="mode-dot"></span><span id="modeText">HYBRID</span></button><button class="assistant-trigger outline-btn" data-open-assistant><span class="tiny-wave"><i></i><i></i><i></i><i></i></span><span>NOVA</span></button><button id="menu" class="menu" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button></div>
+</header>
+<main>
+<section class="hero" id="home">
+  <canvas id="neuralField" aria-hidden="true"></canvas>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="status-dot"></span> WELCOME TO SKYVERSE</div>
+      <h1 aria-label="Shubham Kumar"><span class="hero-line"><span>Shubham</span></span><span class="hero-line"><em>Kumar</em></span></h1>
+      <div class="name-line"><span class="short-line"></span> <span id="roleText">SOFTWARE DEVELOPMENT</span></div>
+      <p>I build software that helps people discover movies and books, explore data, and automate everyday tasks.</p>
+      <div class="hero-actions"><a class="primary-btn" href="#projects">Explore projects</a><button class="outline-btn" data-open-assistant><span class="mic-icon">◉</span> Talk to NOVA</button></div>
+      <div class="tech-strip"><span>PYTHON</span><span>C++</span><span>ML</span><span>WEB</span></div>
+      <div class="command-entry"><button type="button" id="commandTrigger" class="command-trigger"><span class="command-symbol">⌘</span><span><b>Command center</b><small></small></span><kbd>Ctrl K</kbd></button></div>
+    </div>
+    <div class="core-module">
+    <div class="core-area" aria-label="Interactive animated neural energy core">
+      <div class="core-illumination" aria-hidden="true"></div>
+      <div class="hud-corner tl"></div><div class="hud-corner tr"></div><div class="hud-corner bl"></div><div class="hud-corner br"></div>
+      <div class="core-head"><span><b>CORE</b> / SK-01</span><span class="online"><i></i> <span id="coreState">ACTIVE</span></span></div>
+      <div class="orbit-screen">
+        <canvas id="cosmos" aria-hidden="true"></canvas><div class="plot-grid"></div><div class="crosshair cross-x"></div><div class="crosshair cross-y"></div>
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="orbit orbit-d"></div><div class="outer-sweep"></div><div class="pulse-wave"></div><div class="pulse-wave second"></div><div class="radar-sweep"></div>
+        <div class="tick-ring"></div><div class="arc-ring"></div><div class="inner-ring"></div>
+        <button class="core" id="core" title="Activate the assistant" aria-label="Activate assistant"><div class="core-lens"><div class="core-hex"></div><div class="core-center"></div></div></button>
+        <div class="core-label cl-top"><i></i> ORBIT<br>LOCKED</div><div class="core-label cl-bottom">TAP TO<br>OPEN NOVA</div>
+        <span class="satellite s1"></span><span class="satellite s2"></span><span class="satellite s3"></span>
+      </div>
+      <div class="core-foot"><span>SKYVERSE</span><span class="core-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="coreReadout">READY</span></div>
+    </div>
+    <div class="core-controls">
+      <div class="control-button-group"><button id="boostCore" class="core-control" aria-pressed="false"><span class="control-icon">ϟ</span><span>Overdrive</span></button><button id="scanCore" class="core-control"><span class="control-icon scan-icon"></span><span>Scan</span></button><button id="pulseCore" class="core-control"><span class="control-icon pulse-icon">◉</span><span>Pulse</span></button></div>
+      <div class="core-status" id="coreStatus" role="status"><span class="status-dot"></span><span>Tap the core to talk to NOVA</span></div>
+    </div>
+    </div>
+  </div>
+  <div class="hero-bottom"><span>INDIA <span class="slash">/</span> DEVELOPER PORTFOLIO</span><a href="#projects" class="scroll-link"><span></span> SCROLL TO EXPLORE</a><span id="clock">LOCAL TIME --:--</span></div>
+</section>
+<section id="projects" class="section projects">
+  <div class="section-head"><div><div class="eyebrow"><span class="status-dot"></span> PROJECT ARCHIVE</div><h2>Mission <em>files.</em></h2></div><p>Experiments in intelligent systems, practical applications and data-driven problem solving.</p></div>
+  <div class="filters" aria-label="Filter projects"><button class="filter active" data-filter="all">All projects</button><button class="filter" data-filter="ml">Machine learning</button><button class="filter" data-filter="app">Applications</button><button class="filter" data-filter="data">Data science</button></div>
+  <div class="project-grid" id="cards">
+    <article class="project" data-category="ml app"><button class="project-visual rec" data-project="recommender" aria-label="View recommendation system details"><div class="visual-top"><span>RECOMMENDATION ENGINE</span><span class="visual-tag">ML</span></div><div class="rec-graphic"><div class="rec-node rn1"><span>FILM</span><i>▶</i></div><div class="rec-node rn2"><i>▤</i><span>BOOK</span></div><div class="rec-hub"><div class="rec-ring"></div><b>AI</b></div><div class="rec-node rn3"><i>✦</i><span>MATCH</span></div><div class="line l1"></div><div class="line l2"></div><div class="line l3"></div></div><div class="visual-bottom">COLLABORATIVE FILTERING <span>+ CONTENT</span></div></button><div class="project-body"><span class="category">MACHINE LEARNING / WEB APP</span><h3>Movie &amp; Book Recommender</h3><p>A combined recommendation concept that connects cinematic and literary discovery using similarity and user preferences.</p><div class="tags"><span>Python</span><span>Streamlit</span><span>Pandas</span></div><button class="text-btn" data-project="recommender">View project</button></div></article>
+    <article class="project" data-category="ml app"><button class="project-visual face" data-project="attendance" aria-label="View facial recognition attendance details"><div class="visual-top"><span>IDENTITY SCAN</span><span class="visual-tag">CV</span></div><div class="face-graphic"><div class="scan-box"><div class="face-head"></div><div class="face-shoulder"></div><div class="face-cross"></div><div class="scan-line"></div><span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span></div><div class="identity-panel"><i></i><b>FACE</b><span>DETECTION</span><div class="identity-bars"></div><span>ATTENDANCE</span></div></div><div class="visual-bottom">COMPUTER VISION <span>+ AUTOMATION</span></div></button><div class="project-body"><span class="category">COMPUTER VISION / AUTOMATION</span><h3>Face Recognition Attendance</h3><p>Exploring automated attendance workflows through face detection and recognition to reduce manual record keeping.</p><div class="tags"><span>Python</span><span>Computer Vision</span><span>ML</span></div><button class="text-btn" data-project="attendance">View project</button></div></article>
+    <article class="project" data-category="ml data"><button class="project-visual chart-visual" data-project="prediction" aria-label="View price prediction details"><div class="visual-top"><span>PRICE ESTIMATION MODEL</span><span class="visual-tag">DATA</span></div><div class="chart-graphic"><div class="chart-lines"><i style="--h:26%"></i><i style="--h:40%"></i><i style="--h:35%"></i><i style="--h:58%"></i><i style="--h:49%"></i><i style="--h:71%"></i><i style="--h:63%"></i><i style="--h:86%"></i><i style="--h:76%"></i></div><div class="chart-caption">FEATURES <span>→</span> ESTIMATE</div></div><div class="visual-bottom">REGRESSION <span>+ ANALYTICS</span></div></button><div class="project-body"><span class="category">DATA SCIENCE / EXPLORATION</span><h3>Predictive Analytics</h3><p>Exploring laptop and car price prediction with structured datasets, feature selection and regression techniques.</p><div class="tags"><span>Python</span><span>Pandas</span><span>Regression</span></div><button class="text-btn" data-project="prediction">View project</button></div></article>
+  </div>
+</section>
+<section id="skills" class="section skills"><div class="section-head"><div><div class="eyebrow"><span class="status-dot"></span> TECHNICAL CAPABILITIES</div><h2>Skill <em>matrix.</em></h2></div><p>My current toolkit, core learning areas and technologies I use or explore.</p></div>
+  <div class="skill-layout"><div class="skill-feature"><div class="skill-emblem"><div class="emblem-orbit"></div><span>&lt;/&gt;</span></div><div><span class="category" id="skillCategory">CORE FOCUS</span><h3 id="skillTitle">Build. Learn. Iterate.</h3><p id="skillDescription">Select a technical capability to explore the tools and approaches behind my projects.</p><div id="skillTags" class="skill-tags"><span>SELECT A SKILL</span></div><button id="skillAction" class="text-btn" hidden>Explore related projects</button></div></div><div class="skill-list"><div class="skill-row"><div class="skill-icon">PY</div><div><b>Programming</b><span>Python · C++ · Java fundamentals</span></div><span class="skill-state">CORE</span></div><div class="skill-row"><div class="skill-icon">ML</div><div><b>Machine Learning</b><span>Recommendation · Regression · Computer vision</span></div><span class="skill-state">FOCUS</span></div><div class="skill-row"><div class="skill-icon">DB</div><div><b>Data &amp; Databases</b><span>Pandas · MySQL · Data analysis</span></div><span class="skill-state">LEARNING</span></div><div class="skill-row"><div class="skill-icon">UI</div><div><b>Application Development</b><span>Streamlit · Spring fundamentals · Web technology</span></div><span class="skill-state">LEARNING</span></div><div class="skill-row"><div class="skill-icon">DS</div><div><b>Computer Science</b><span>DSA · OOP · Cloud computing</span></div><span class="skill-state">CORE</span></div></div></div>
+</section>
+<section id="about" class="section about"><div class="about-panel"><div class="about-ident"><div class="identity-symbol"><div>SK</div></div><div class="eyebrow"><span class="status-dot"></span> PROFILE LOADED</div><div class="identity-data"><span>NAME</span><b>Shubham Kumar</b><span>FOCUS</span><b>Computer Science &amp; ML</b><span>BASED IN</span><b>India</b></div></div><div class="about-copy"><div class="eyebrow">ABOUT ME</div><h2>Curiosity is my<br><em>operating system.</em></h2><p>I'm Shubham, a computer science learner passionate about building software that solves real problems. My interests span programming, machine learning, data analysis and building intuitive interfaces.</p><p>I believe the best way to learn is to build — experimenting with new ideas, improving one step at a time and finding creative ways to combine technology with purpose.</p><div class="about-values"><span><i></i> Problem solving</span><span><i></i> Continuous learning</span><span><i></i> Creative engineering</span></div></div></div></section>
+<section id="contact" class="section contact"><div class="contact-copy"><div class="eyebrow"><span class="status-dot"></span> COMMUNICATION CHANNEL</div><h2>Let's build the<br><em>next thing.</em></h2><p>Interested in collaborating, discussing projects or exploring new opportunities? Compose an introduction here.</p><p class="muted">Direct contact links have not been added yet.</p></div><form id="contactForm" class="contact-form"><label for="sender">Your name</label><input id="sender" name="name" autocomplete="name" placeholder="Name" required><label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><label for="message">Message</label><textarea id="message" name="message" placeholder="What would you like to discuss?" required rows="4"></textarea><button class="primary-btn" type="submit">Copy introduction</button><small id="formStatus" aria-live="polite">Copies your introduction to the clipboard; does not send it.</small></form></section>
+</main>
+<footer><a class="brand" href="#home"><span class="brandmark"><i></i><i></i><i></i></span><span>SKY<span class="brand-dot">VERSE</span></span></a><span>Shubham Kumar · SKYVERSE</span><a href="#home">Back to top</a></footer>
+<button class="floating-assistant" data-open-assistant aria-label="Open portfolio assistant"><i></i><span>◉</span></button>
+<aside class="assistant" id="assistant" aria-label="Portfolio assistant" aria-hidden="true">
+ <div class="assistant-head"><div class="assistant-logo"><span></span></div><div><b>N.O.V.A.</b><small id="novaState">Portfolio assistant · Online</small></div><div class="nova-voice" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><button id="closeAssistant" class="icon-btn" aria-label="Close assistant">×</button></div>
+ <div class="assistant-info">A voice-enabled guide to Shubham's portfolio. Ask about projects, skills or background.</div>
+ <div id="messages" class="messages" aria-live="polite"><div class="bubble bot"><b>NOVA</b><p>Welcome. I'm NOVA, your portfolio guide. How can I help you explore?</p></div></div>
+ <div class="quick-prompts"><button data-prompt="Show projects">Projects</button><button data-prompt="What are your skills?">Skills</button><button data-prompt="Tell me about Shubham">About</button><button data-prompt="Contact Shubham">Contact</button><button data-prompt="Scan portfolio">Scan</button><button data-prompt="Activate overdrive">Overdrive</button></div>
+ <div id="voiceStatus" class="voice-status">Type a message or use the microphone.</div>
+ <form id="chatForm" class="chat-form"><input id="chatInput" aria-label="Ask the assistant" placeholder="Enter a command..." autocomplete="off"><button id="mic" type="button" title="Voice input" aria-label="Voice input">🎙</button><button type="submit" aria-label="Send message">Send</button></form>
+ <label class="speech-label"><input type="checkbox" id="speech"> Speak responses</label>
+</aside>
+<dialog id="projectDialog"><div class="dialog-head"><span class="eyebrow"><span class="status-dot"></span> MISSION DETAILS</span><button id="closeDialog" class="icon-btn" aria-label="Close project details">×</button></div><div id="dialogContent"></div><button class="outline-btn" id="backProjects">Back to projects</button></dialog>
+<dialog id="commandDialog" class="command-dialog"><div class="dialog-head"><span class="eyebrow"><span class="status-dot"></span> COMMAND CENTER</span><button id="closeCommand" class="icon-btn" aria-label="Close command center">×</button></div><label class="command-search"><span>⌕</span><input id="commandSearch" autocomplete="off" aria-label="Search commands" placeholder="Search controls or sections..."></label><div id="commandList" class="command-list"></div><div class="command-footer"><span>↑ ↓ Navigate · Enter to activate</span><span>Esc to close</span></div></dialog>
+<div id="motionToast" class="motion-toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+<script src="experience.js"></script><script src="sky.js"></script>
+</body>
+</html>
